@@ -1,0 +1,20 @@
+name: software-factory-worker-profile
+version: 0.1.0
+description: "General Software Factory worker profile with Kanban workflow, retry/escalation, remote Sprite development, and durable handoff discipline."
+author: Software Factory
+license: MPL-2.0
+source:
+  type: monorepo-generated
+  monorepo: software-factory-profiles
+  role: worker
+  generated_repo: software-factory-worker-profile
+distribution_owned:
+  - README.md
+  - SOUL.md
+  - config.yaml
+  - LICENSE
+  - CHANGELOG.md
+  - skills/devops/software-factory-kanban-workflow/
+  - skills/devops/remote-sprite-development/
+  - skills/devops/kanban-worker/
+  - skills/autonomous-ai-agents/hermes-agent/
